@@ -1,6 +1,6 @@
 {
   "agent": "ashley",
-  "last_seen": "2026-12-02T02:32:19Z",
+  "last_seen": "2026-12-02T03:02:23Z",
   "status": "online",
   "current_task": "auto-detected: /usr/bin/python3 /home/kenneth/hermes/heartbeat.py --loop",
   "model_in_use": "deepseek-v4-flash",

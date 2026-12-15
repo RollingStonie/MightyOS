@@ -1,8 +1,8 @@
 {
   "agent": "mighty",
-  "last_seen": "2026-12-15T17:48:58Z",
+  "last_seen": "2026-12-15T18:19:07Z",
   "status": "online",
-  "current_task": "auto-detected: /home/kenneth/.hermes/installs/620355c412911ac6/pm-runtime/generations/5caf682f9a14403cbaa15aed8a5f3c55/bin/python -I -B",
+  "current_task": "auto-detected: /usr/bin/python3 /home/kenneth/hermes/heartbeat.py --loop",
   "model_in_use": "unknown",
   "results_today": 0,
   "errors_today": 0,

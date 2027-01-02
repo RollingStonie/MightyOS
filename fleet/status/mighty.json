@@ -1,6 +1,6 @@
 {
   "agent": "mighty",
-  "last_seen": "2027-01-01T23:56:45Z",
+  "last_seen": "2027-01-02T00:26:54Z",
   "status": "online",
   "current_task": "auto-detected: /usr/bin/python3 /home/kenneth/hermes/heartbeat.py --loop",
   "model_in_use": "unknown",
